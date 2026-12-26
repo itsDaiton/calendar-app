@@ -1,7 +1,7 @@
 # Calendar App
 Osobní kalendář vytvořen v technologiích React, TypeScript a Tailwind CSS.
 
-**https://daiton-calendar.onrender.com**
+**https://daiton-calendar.vercel.app**
 
 ## Popis
 Jedná se o single-page application v podobě kalendáře. Aplikace je plně responsivní pro všecha zařízení, včetně mobilních zařízení.
